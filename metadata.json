@@ -1,0 +1,5 @@
+{
+  "name": "TechFix AI - Manutenção de Celulares",
+  "description": "Assistente inteligente para técnicos de manutenção de smartphones Android e iPhone. Diagnósticos via IA, guias de reparo e gestão de ordens de serviço.",
+  "requestFramePermissions": []
+}
